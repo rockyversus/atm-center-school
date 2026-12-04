@@ -1,15 +1,15 @@
 # АТМ-Центр — школа менеджмента Павла Вайнштейна
 
-Первая консервативная сборка для просмотра Вадимом, 4 декабря 2026 года. [Открыть сборку](https://atm-center-vadim-review.astralriver256.chatgpt.site).
+Первая консервативная сборка для просмотра Вадимом, 4 декабря 2026 года. [Открыть сборку](https://rockyversus.github.io/atm-center-school/).
 
 Статические HTML, CSS и изображения. Главная страница — `index.html`. Для локального просмотра достаточно открыть её в браузере. Все четыре страницы, портрет, иллюстрации и обложки читаются из этого каталога. Ссылки на действующую школу ведут на GetCourse.
 
 | Страница | Что открыть в сборке | Оригинал |
 | --- | --- | --- |
-| Главная | [Пять разделов и пример из «Пятого элемента»](index.html) | [Главная школы](https://atm-center.getcourse.ru/main) |
-| Основатель | [Павел Вайнштейн](founder.html) | [Основатель школы](https://atm-center.getcourse.ru/founder) |
-| Каталог | [Фундамент изменений и Создание команды](programm.html) | [Описание учебных программ и курсов](https://atm-center.getcourse.ru/programm#программы) |
-| Описание | [Логика программы «Взаимопонимание»](ponimanie.html) | [Авторское слайд-шоу](https://atm-center.getcourse.ru/show-ponimanie) |
+| Главная | [Пять разделов и пример из «Пятого элемента»](https://rockyversus.github.io/atm-center-school/index.html) | [Главная школы](https://atm-center.getcourse.ru/main) |
+| Основатель | [Павел Вайнштейн](https://rockyversus.github.io/atm-center-school/founder.html) | [Основатель школы](https://atm-center.getcourse.ru/founder) |
+| Каталог | [Фундамент изменений и Создание команды](https://rockyversus.github.io/atm-center-school/programm.html) | [Описание учебных программ и курсов](https://atm-center.getcourse.ru/programm#программы) |
+| Описание | [Логика программы «Взаимопонимание»](https://rockyversus.github.io/atm-center-school/ponimanie.html) | [Авторское слайд-шоу](https://atm-center.getcourse.ru/show-ponimanie) |
 
 ## Что показать Павлу
 
