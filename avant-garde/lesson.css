@@ -21,6 +21,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid #ba4d15;outline-offset:4
 .kicker{display:flex;align-items:center;gap:13px;font:700 12px/1.3 var(--sans);text-transform:uppercase;letter-spacing:.13em;color:var(--blue)}
 .ink-line{width:32px;height:2px;background:currentColor;flex:none}
 .hero h1,.inner-page h1{font:400 clamp(49px,4.7vw,72px)/1.01 var(--serif);letter-spacing:-.035em;text-wrap:pretty}
+.school-overview{display:contents}
 .school-title{grid-area:title;max-width:15em}
 .hero h1 em{display:block;color:var(--blue);font-weight:400}
 .button{display:inline-flex;align-items:center;gap:24px;background:var(--blue);color:white;padding:13px 20px;min-height:48px;font-weight:600;font-size:15px;line-height:1.4;text-decoration:none;border:1px solid var(--blue)}
@@ -160,3 +161,68 @@ details[open]>summary .toggle:after{display:none}
 .copy-tools button:focus-visible{outline:3px solid #ba4d15;outline-offset:4px}
 .copy-tools [role=status]{font-size:15px;color:var(--muted)}
 @media(max-width:680px){.letter{padding:16px}.approval-note{margin-top:30px}}
+
+/* Give the school, its founder and the teaching example room to stand on their own. */
+@media screen and (min-width: 1500px) {
+  .school-home {
+    --home-width: min(86vw, 3600px);
+    --home-unit: clamp(18px, .84vw, 34px);
+    display: flex;
+    flex-direction: column;
+    min-height: 100svh;
+    font-size: var(--home-unit);
+  }
+  .school-home .frame { width: var(--home-width); }
+  .school-home main { flex: 1; display: flex; flex-direction: column; }
+  .school-home .hero {
+    flex: 1;
+    align-content: center;
+    column-gap: 4vw;
+    padding-block: clamp(28px, 4.5vh, 76px);
+  }
+  .school-home .masthead-inner { min-height: clamp(76px, 7.5vh, 120px); }
+  .school-home .brand b { font-size: clamp(36px, 1.8vw, 64px); }
+  .school-home .brand span { font-size: .73em; }
+  .school-home .masthead nav { gap: 1.7em; }
+  .school-home .masthead nav a, .lesson-links > a { font-size: .9em; }
+  .hero h1 { font-size: clamp(68px, 4.2vw, 92px); }
+  .hero .school-intro { max-width: 53ch; font-size: 1.13em; line-height: 1.45; }
+  .hero .portrait { max-width: min(100%, 50vh, 620px); }
+  .hero .portrait figcaption { display: grid; gap: .28em; }
+  .hero .portrait figcaption a { font-size: 1.22em; }
+  .hero .portrait figcaption span { font-size: .86em; line-height: 1.42; }
+  .hero .exercise { width: 100%; max-width: 44em; }
+  .hero .kicker { font-size: .69em; }
+  .hero .exercise h2 { font-size: 1.8em; }
+  .hero .dialogue { margin-block: 1em; }
+  .hero .dialogue > div { grid-template-columns: 6.32em 1fr; }
+  .hero .dialogue dt, .hero .exchange b { font-size: .75em; }
+  .hero .dialogue dd { font-size: 1.28em; }
+  .hero .prompt { font-size: 1.4em; }
+  .hero .case-answer > summary { padding: .8em 1.1em; font-size: .92em; }
+  .hero .revealed h3 { font-size: 1.2em; }
+  .hero .revealed p, .hero .follow-up { font-size: 1em; }
+  .hero .follow-up h3 { font-size: 1.45em; }
+  .hero .follow-up .source { font-size: .8em; }
+  .hero .exchange { font-size: 1.24em; }
+  .school-home .lesson-links { gap: .8em 2.3em; padding-block: 1em; margin: 0 auto; }
+  .school-home .footer { padding-block: 1.25em; font-size: .8em; }
+}
+
+@media screen and (min-width: 2000px) {
+  .school-home .hero {
+    grid-template-columns: minmax(0, 1.04fr) minmax(0, .73fr) minmax(0, 1.18fr);
+    grid-template-areas: "overview portrait exercise";
+    column-gap: clamp(40px, 2.65vw, 112px);
+  }
+  .school-overview { display: block; grid-area: overview; }
+  .hero h1 { font-size: clamp(56px, 2.8vw, 110px); }
+  .hero .school-intro { margin-top: 1.1em; font-size: 1em; max-width: 44ch; }
+  .hero .portrait { max-width: min(680px, 47.7svh); margin-inline: auto; }
+  .hero .photo-link { aspect-ratio: 0.9; }
+  .hero .exercise { margin: 0; padding: 1em 0 0; border-top: 3px solid var(--blue); }
+  .hero .exercise h2 { margin-top: .45em; }
+  .hero .dialogue > div { display: block; }
+  .hero .dialogue > div + div { margin-top: .55em; }
+  .hero .dialogue dd { margin-top: .15em; }
+}
