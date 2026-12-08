@@ -12,49 +12,43 @@
   </div>
 </header>
 <main id="content">
-  <div class="hero frame">
+  <article class="hero frame" aria-labelledby="lesson-title">
     <div class="hero-copy">
       <p class="kicker"><span class="ink-line"></span>Взаимопонимание</p>
-      <h1>На встрече все согласились. <em>Почему потом каждый сделал по-своему?</em></h1>
-      <p class="opening">«Я понятно объясняю». «Я понимаю собеседника». А если после встречи вы с коллегой по отдельности запишете, что должно быть готово к пятнице, ответы совпадут?</p>
-      <a class="button" href="#case">Разобрать ситуацию <span aria-hidden="true">↓</span></a>
+      <h1 id="lesson-title">На встрече все согласились. <em>Почему потом каждый сделал <span class="keep-word">по-своему?</span></em></h1>
+      <div id="case" class="exercise">
+        <dl class="dialogue">
+          <div><dt>Руководитель</dt><dd>Сравни к пятнице предложения трёх поставщиков.</dd></div>
+          <div><dt>Сотрудник</dt><dd>Хорошо, подготовлю.</dd></div>
+        </dl>
+        <h2 class="prompt" id="case-title">А вы что принесли бы в пятницу?</h2>
+        <details class="case-answer">
+          <summary><span class="closed-label">Посмотреть, чего ждал руководитель</span><span class="open-label">Свернуть разбор</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div class="revealed">
+            <section><h3>Руководитель ждёт рекомендации</h3><p>В пятницу ему предстоит защитить выбор на совещании. Он ждёт, что сотрудник предложит одного поставщика и объяснит почему.</p></section>
+            <section><h3>Сотрудник готовит таблицу</h3><p>Он собирается сравнить цены, сроки и условия. Выбор поставщика, как он понял, за руководителем.</p></section>
+          </div>
+          <section class="follow-up">
+            <h3>Что спросить ещё на встрече?</h3>
+            <div class="exchange">
+              <p><b>Сотрудник</b>Я сравню цены и сроки в таблице. Этого хватит или мне предложить, кого выбрать?</p>
+              <p><b>Руководитель</b>Предложи одного и объясни почему. В пятницу я представлю твой вариант на совещании.</p>
+            </div>
+            <p>Теперь оба знают, что подготовить к пятнице: таблицу и рекомендацию. Чтобы выяснить это до начала работы, сотруднику хватило одного вопроса.</p>
+            <p class="source">Диалог составлен для этого разбора. <a href="understanding.html#chapter-4">Как проверить понимание с помощью активного слушания</a></p>
+          </section>
+        </details>
+      </div>
     </div>
     <figure class="portrait">
       <a href="pavel.html" class="photo-link" aria-label="Об основателе школы Павле Вайнштейне"><img src="../pavel.webp" alt="Павел Вайнштейн с микрофоном во время выступления" width="650" height="894" fetchpriority="high"></a>
       <figcaption><a href="pavel.html">Павел Вайнштейн</a><span>Основатель школы менеджмента</span></figcaption>
     </figure>
-  </div>
-  <article class="case" id="case" aria-labelledby="case-title">
-    <div class="frame sheet">
-      <div class="margin-note"><p class="kicker"><span class="ink-line"></span>Учебный пример</p></div>
-      <div class="reading">
-        <h2 id="case-title">Что будет готово в пятницу?</h2>
-        <p>Пора выбрать поставщика. В конце встречи руководитель и сотрудник договариваются о следующем шаге.</p>
-        <div class="dialogue" aria-label="Диалог на встрече">
-          <div><span class="speaker">Руководитель</span><p>«Сравни к пятнице предложения трёх поставщиков».</p></div>
-          <div><span class="speaker">Сотрудник</span><p>«Хорошо, подготовлю».</p></div>
-        </div>
-        <p class="prompt">Представьте себя на месте сотрудника. Что вы принесёте в пятницу?</p>
-        <details class="reveal">
-          <summary><span class="closed-label">Сверить ожидания</span><span class="open-label">Ожидания участников</span><span class="toggle" aria-hidden="true"></span></summary>
-          <div class="revealed">
-            <section><h3>Сотрудник готовит таблицу</h3><p>Он собирается сравнить цены, сроки и условия. Выбор поставщика, как он понял, за руководителем.</p></section>
-            <section><h3>Руководитель ждёт рекомендации</h3><p>Он рассчитывает увидеть, кого предлагает выбрать сотрудник и почему. В пятницу ему предстоит защитить выбор на совещании.</p></section>
-            <p class="finding">Оба помнят про трёх поставщиков и пятницу. Они упустили один вопрос: кто предложит решение?</p>
-          </div>
-        </details>
-        <h2 class="second-title">Что спросить ещё на встрече</h2>
-        <p>Попробуйте сказать вслух, что именно вы собираетесь принести в пятницу. У руководителя ещё будет возможность уточнить, чего он ждёт.</p>
-        <div class="exchange">
-          <p><b>Сотрудник</b>Я сравню цены и сроки в таблице. Этого хватит или мне предложить, кого выбрать?</p>
-          <p><b>Руководитель</b>Предложи одного и объясни почему. В пятницу я представлю твой вариант на совещании.</p>
-        </div>
-        <p>Теперь оба ждут одного результата: таблицы и рекомендации с обоснованием. Проверить это удалось ещё на встрече.</p>
-        <p class="source">Диалог составлен для этого разбора. <a href="understanding.html#chapter-4">Как проверить понимание с помощью активного слушания</a></p>
-        <div class="next"><a class="text-link" href="understanding.html">О программе «Взаимопонимание» <span aria-hidden="true">→</span></a><a href="isl.html">Ещё один разбор: отзыв клиента</a><a href="topics.html">Все темы обучения</a></div>
-      </div>
-    </div>
   </article>
+  <nav class="frame next lesson-links" aria-label="Продолжить обучение">
+    <a class="text-link" href="understanding.html">О программе «Взаимопонимание» <span aria-hidden="true">→</span></a>
+    <a href="isl.html">Ещё один разбор: отзыв клиента</a><a href="topics.html">Все темы обучения</a>
+  </nav>
 </main>
 <footer class="footer"><div class="frame"><span>АТМ-Центр · Школа менеджмента Павла Вайнштейна</span><a href="mailto:info@atm-center.ru">info@atm-center.ru</a></div></footer>
 </body></html>
